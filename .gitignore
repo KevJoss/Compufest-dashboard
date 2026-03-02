@@ -1,0 +1,11 @@
+# Entorno Virtual
+CS_Fest/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de caché del SO
+.DS_Store
+Thumbs.db
